@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(yarn install *)",
+      "Bash(yarn build *)",
+      "Bash(yarn lint *)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(node -e ' *)",
+      "Bash(echo \"exit:$?\")"
+    ]
+  }
+}

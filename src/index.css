@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-surface font-sans text-body antialiased;
+    margin: 0;
+  }
+
+  /* Hide native number input spinners — not needed here, but keeps inputs clean. */
+  input[type='date']::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+  }
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+}
+
+@layer utilities {
+  /* Thin, branded scrollbars for the cart / tables on POS screens. */
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: #cdd9e8 transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background-color: #cdd9e8;
+    border-radius: 9999px;
+  }
+}
